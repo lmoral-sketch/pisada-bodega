@@ -125,3 +125,16 @@ no aprobadas**.
   - Los tres flancos conocidos siguen en pie y están declarados: tiempos de servicio
     estimados, costo del atraso supuesto, y ausencia de reproceso y ausentismo en el modelo.
 - **Propuestas no aprobadas:** ninguna.
+
+## 2026-12-02 | agente: Claude Code (claude-opus-5)
+
+- **Prompt:** «la subio hace poco la rubrica, verifica en ese documento que no haya cambiado nada. ademas dale una ultima revisada total del trabajo y enviame la presentacion final» + «y el guion de ayuda para cada uno».
+- **Cambios:**
+  - **Verificado que el enunciado no cambió:** se comparó el PDF recién descargado contra el original. Mismo MD5 (`5925acc8…`), byte por byte, y sin diferencias de texto.
+  - Revisión final: repositorio limpio y sincronizado, las siete imágenes que referencia la presentación existen, 17 láminas, tres por integrante, los tres colores del manual y la tipografía correctos, y los cuatro apartados exigidos presentes.
+  - `docs/Presentacion-Bodega-Pisada.pdf`: las 17 láminas impresas a PDF apaisado 16:9 (1200×675 pt), para subir o compartir sin depender del HTML y su carpeta de recursos.
+  - `docs/guion-exposicion.md`: qué dice cada integrante lámina por lámina, con los tiempos, las indicaciones de coordinación entre quienes exponen en desorden y dos reglas para las preguntas.
+- **Defectos conocidos:**
+  - El PDF de la presentación se genera con un script fuera del repositorio, porque requiere Chrome y puppeteer y no corresponde sumarlos como dependencias (regla 6). El HTML sigue siendo la fuente; el PDF hay que regenerarlo a mano si cambian las láminas.
+  - La lámina 16 la expone Matías y viene después de las tres de Lucas: queda una transición fuera de orden que el guion advierte pero que conviene ensayar.
+- **Propuestas no aprobadas:** ninguna.

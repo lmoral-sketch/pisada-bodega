@@ -174,6 +174,8 @@ bodega/
 │   ├── presentacion.html   17 láminas, generadas desde los resultados
 │   ├── defensa.md          Preguntas probables del profesor y cómo responderlas
 │   ├── rubrica.md          Cada criterio de evaluación contra su evidencia
+│   ├── guion-exposicion.md Qué dice cada integrante, lámina por lámina
+│   └── Presentacion-Bodega-Pisada.pdf
 │   └── graficos/           Los cinco gráficos
 └── logs/prompts.md     Registro de prompts exigido por el enunciado
 ```
