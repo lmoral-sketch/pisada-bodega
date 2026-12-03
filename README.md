@@ -175,6 +175,7 @@ bodega/
 │   ├── defensa.md          Preguntas probables del profesor y cómo responderlas
 │   ├── rubrica.md          Cada criterio de evaluación contra su evidencia
 │   ├── guion-exposicion.md Qué dice cada integrante, lámina por lámina
+│   ├── Guion-Exposicion-Bodega-Pisada.pdf
 │   └── Presentacion-Bodega-Pisada.pdf
 │   └── graficos/           Los cinco gráficos
 └── logs/prompts.md     Registro de prompts exigido por el enunciado

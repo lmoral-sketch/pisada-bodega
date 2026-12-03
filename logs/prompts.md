@@ -157,3 +157,16 @@ no aprobadas**.
   bloques no duran exactamente lo mismo: el de Gabriel es el más denso y el de Catalina el más
   liviano. El guion lo advierte para que lo compensen al ensayar.
 - **Propuestas no aprobadas:** ninguna.
+
+## 2026-12-02 | agente: Claude Code (claude-opus-5)
+
+- **Prompt:** «podrias dejar el guion en pdf».
+- **Cambios:** `docs/Guion-Exposicion-Bodega-Pisada.pdf`, 14 páginas tamaño Carta, generado
+  desde `guion-exposicion.md` con la identidad UTEM. El bloque de cada integrante **empieza en
+  página nueva**, de modo que cada uno puede imprimir solo sus dos hojas. El texto que se dice
+  en voz alta va destacado en celeste y las notas para el expositor en verde, para que no se
+  confundan al leer de reojo mientras se expone.
+- **Defectos conocidos:** igual que el PDF de la presentación, se genera con un script fuera
+  del repositorio porque requiere Chrome y puppeteer. El Markdown sigue siendo la fuente; si
+  cambia el guion, el PDF hay que rehacerlo.
+- **Propuestas no aprobadas:** ninguna.
