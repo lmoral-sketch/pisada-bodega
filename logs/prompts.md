@@ -138,3 +138,22 @@ no aprobadas**.
   - El PDF de la presentación se genera con un script fuera del repositorio, porque requiere Chrome y puppeteer y no corresponde sumarlos como dependencias (regla 6). El HTML sigue siendo la fuente; el PDF hay que regenerarlo a mano si cambian las láminas.
   - La lámina 16 la expone Matías y viene después de las tres de Lucas: queda una transición fuera de orden que el guion advierte pero que conviene ensayar.
 - **Propuestas no aprobadas:** ninguna.
+
+## 2026-12-02 | agente: Claude Code (claude-opus-5)
+
+- **Prompt:** «el guion hazlo de corrido, que ninguno se interrumpa ej integrante 1 de 1 a 4 integrante2 de 5 a 8 etc».
+- **Cambios:**
+  - Reasignadas las láminas 13 y 16 para que cada integrante exponga un bloque **consecutivo**
+    y no vuelva a tomar la palabra: Catalina 2–4, Gabriel 5–7, Bianca 8–10, Matías 11–13 y
+    Lucas 14–16, más la portada y el cierre compartidos. Antes Matías tenía 11, 12 y 16, con
+    las tres de Lucas en medio.
+  - El corte también quedó mejor por tema: Matías cierra su bloque presentando las cinco
+    intervenciones, que es la consecuencia directa de su diagnóstico, y Lucas termina con el
+    argumento más fuerte, el límite después de la mejora.
+  - `docs/guion-exposicion.md` reescrito con el orden nuevo, y cada bloque ahora **termina
+    nombrando a quien sigue**, para que las entregas no dejen silencios.
+  - Regenerado `docs/Presentacion-Bodega-Pisada.pdf` con los nombres actualizados al pie.
+- **Defectos conocidos:** el reparto sigue siendo de tres láminas por persona, pero los
+  bloques no duran exactamente lo mismo: el de Gabriel es el más denso y el de Catalina el más
+  liviano. El guion lo advierte para que lo compensen al ensayar.
+- **Propuestas no aprobadas:** ninguna.

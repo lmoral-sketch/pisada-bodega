@@ -368,7 +368,7 @@ def construir():
      problema</strong>: es el cuello del control propagándose hacia atrás.</p>"""))
 
     # 12 ── Intervenciones
-    L.append(lamina(next(num_lamina), T, "Mejoras simuladas", "Lucas Mora", """
+    L.append(lamina(next(num_lamina), T, "Mejoras simuladas", "Matías Torres", """
   <h2>Cinco intervenciones, mismas semillas</h2>
   <div class="figura"><img src="graficos/g4-escenarios.png" alt="Escenarios"></div>"""))
 
@@ -402,7 +402,7 @@ def construir():
     margen_extra = (extra * p.DIAS_HABILES_MES
                     * (p.MARGEN_LOGISTICO_POR_PEDIDO - p.INSUMOS_POR_PEDIDO))
     L.append(lamina(next(num_lamina), T, "Simulación con los nuevos resultados",
-                    "Matías Torres", f"""
+                    "Lucas Mora", f"""
   <h2>La mejora no solo reduce atrasos:<br>habilita crecer</h2>
   <p class="grande">Se repitió el barrido completo de carga con la configuración propuesta.</p>
   <div class="cifras">

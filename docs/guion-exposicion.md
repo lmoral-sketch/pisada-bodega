@@ -4,22 +4,24 @@ Qué dice cada uno, lámina por lámina. El texto en cursiva se puede decir casi
 **conviene decirlo con palabras propias**: la rúbrica evalúa la defensa, y se nota cuando
 alguien recita.
 
-**Duración objetivo:** 15 minutos de exposición. Tres láminas por integrante, unos **2:45
-cada uno**, más la portada y el cierre.
+Cada integrante expone **tres láminas seguidas** y no vuelve a tomar la palabra hasta el
+cierre. Nadie interrumpe a nadie.
+
+**Duración objetivo:** 15 minutos.
+
+| Quién | Láminas | Minutos | Tema |
+|---|---|---|---|
+| Quien abra | 1 | 0:00 – 0:30 | Portada |
+| **Catalina Araniz** | **2 – 4** | 0:30 – 3:15 | El problema y el sistema |
+| **Gabriel Araya** | **5 – 7** | 3:15 – 6:00 | Por qué hay que simular |
+| **Bianca Torres** | **8 – 10** | 6:00 – 8:45 | La demanda, el dinero y los números |
+| **Matías Torres** | **11 – 13** | 8:45 – 11:30 | Los límites y el diagnóstico |
+| **Lucas Mora** | **14 – 16** | 11:30 – 14:15 | Qué hacer y cuánto vale |
+| Los cinco | 17 | 14:15 – 15:00 | Conclusiones |
 
 **Lo que viene después es lo que más pesa:** las preguntas. Cada uno debería leer
 [`defensa.md`](defensa.md) completo, no solo su parte, porque el profesor puede preguntarle a
 cualquiera sobre cualquier lámina.
-
-| Quién | Láminas | Minutos |
-|---|---|---|
-| Todos | 1 | 0:00 – 0:30 |
-| **Catalina Araniz** | 2, 3, 4 | 0:30 – 3:15 |
-| **Gabriel Araya** | 5, 6, 7 | 3:15 – 6:00 |
-| **Bianca Torres** | 8, 9, 10 | 6:00 – 8:45 |
-| **Matías Torres** | 11, 12, 16 | 8:45 – 11:30 |
-| **Lucas Mora** | 13, 14, 15 | 11:30 – 14:15 |
-| Todos | 17 | 14:15 – 15:00 |
 
 ---
 
@@ -33,7 +35,7 @@ cualquiera sobre cualquier lámina.
 
 ---
 
-# CATALINA · El problema y el sistema
+# CATALINA · Láminas 2 a 4 · El problema y el sistema
 
 ## Lámina 2 — El problema por resolver
 
@@ -47,7 +49,7 @@ cualquiera sobre cualquier lámina.
 > **cuándo**."*
 
 **Si preguntan de dónde salen los 300 pedidos:** es el volumen de un comercio electrónico
-chileno de tamaño medio; está justificado en el modelo económico, lámina 9.
+chileno de tamaño medio; está justificado en el modelo económico, que ve Bianca.
 
 ## Lámina 3 — El sistema modelado
 
@@ -64,7 +66,7 @@ chileno de tamaño medio; está justificado en el modelo económico, lámina 9.
 > *El segundo: las llegadas no son constantes. Siguen el perfil horario real del comercio,
 > con dos crestas."*
 
-**Señalar con el cursor** la mesa entre empaque y control al decirlo.
+**Señala con el cursor** la mesa entre empaque y control al decirlo.
 
 ## Lámina 4 — Cumplimiento de los requerimientos
 
@@ -72,16 +74,18 @@ chileno de tamaño medio; está justificado en el modelo económico, lámina 9.
 > pedía el enunciado.*
 >
 > *Dos colas en serie: tenemos tres. Una estación con tres o más servidores: picking tiene
-> tres. El modelo no calculable con las fórmulas del ramo: Gabriel lo explica en la siguiente.
-> Los indicadores de colas, las pruebas de carga y la re-simulación están todos, y vamos a
-> pasar por cada uno."*
+> tres. El modelo no calculable con las fórmulas del ramo: eso lo explica Gabriel ahora. Los
+> indicadores de colas, las pruebas de carga y la re-simulación están todos, y vamos a pasar
+> por cada uno.*
+>
+> *Gabriel."*
 
-> **Catalina:** esta lámina es corta a propósito. Es un índice, no un tema. No te detengas
-> más de treinta segundos.
+> **Catalina:** esta lámina es un índice, no un tema. No te detengas más de treinta segundos.
+> Cerrar nombrando a Gabriel hace limpia la entrega.
 
 ---
 
-# GABRIEL · Por qué hay que simular
+# GABRIEL · Láminas 5 a 7 · Por qué hay que simular
 
 ## Lámina 5 — Por qué no se puede resolver con fórmulas
 
@@ -118,8 +122,8 @@ chileno de tamaño medio; está justificado en el modelo económico, lámina 9.
 > *Lo que la fórmula **no** puede decir es cuánto crece en esas dos horas. Eso lo responde la
 > simulación."*
 
-> **Gabriel:** esta es la lámina técnicamente más densa. Ve despacio por la tabla, columna por
-> columna. Si el profesor va a interrumpir, va a ser acá.
+> **Gabriel:** esta es la lámina técnicamente más densa. Ve despacio, columna por columna. Si
+> el profesor va a interrumpir, va a ser acá.
 
 ## Lámina 7 — De dónde sale cada distribución
 
@@ -137,13 +141,15 @@ chileno de tamaño medio; está justificado en el modelo económico, lámina 9.
 >
 > *Y un detalle que casi nos cuesta caro: la librería recibe los parámetros de la normal
 > subyacente, no la media observada. Pasarle 4,5 directamente habría dado tiempos de 97
-> minutos. Lo detectamos verificando, y está documentado."*
+> minutos. Lo detectamos verificando, y está documentado.*
+>
+> *Bianca sigue con la demanda y los números."*
 
-> Ese último párrafo **dilo**. Mostrar un error propio detectado y corregido suma.
+> Ese párrafo del error **dilo**. Mostrar un error propio detectado y corregido suma.
 
 ---
 
-# BIANCA · La demanda, el dinero y los números
+# BIANCA · Láminas 8 a 10 · La demanda, el dinero y los números
 
 ## Lámina 8 — La demanda tiene forma
 
@@ -178,21 +184,23 @@ chileno de tamaño medio; está justificado en el modelo económico, lámina 9.
 > *Picking y empaque se ven cómodos: utilización de 0,74 y 0,78. El control está en **0,86**,
 > claramente más cargado.*
 >
-> *Pero miren la última columna, que no es un indicador clásico de colas y lo agregamos
-> nosotros: **el empaque queda bloqueado en el 9,8 % de los pedidos**. Casi uno de cada diez.*
+> *Pero miren la última columna, que no es un indicador clásico y lo agregamos nosotros: **el
+> empaque queda bloqueado en el 9,8 % de los pedidos**. Casi uno de cada diez.*
 >
 > *El pedido completo demora veinte minutos de media y treinta y ocho coma seis en el
 > percentil noventa y cinco.*
 >
 > *Y una advertencia honesta: entre días, el cumplimiento varía de 88,7 a 96,2 por ciento. Esa
-> dispersión es parte del resultado, no ruido que escondamos."*
+> dispersión es parte del resultado, no ruido que escondamos.*
+>
+> *Matías."*
 
-> **Bianca:** el último párrafo es importante. Reportar el rango y no solo el promedio es
-> exactamente lo que el ramo enseña.
+> **Bianca:** el párrafo del rango es importante. Reportar la dispersión y no solo el
+> promedio es exactamente lo que el ramo enseña.
 
 ---
 
-# MATÍAS · Los límites
+# MATÍAS · Láminas 11 a 13 · Los límites y el diagnóstico
 
 ## Lámina 11 — Hasta dónde aguanta
 
@@ -221,41 +229,25 @@ chileno de tamaño medio; está justificado en el modelo económico, lámina 9.
 > detenido con una caja en la mano, y pediría más espacio en la mesa. El empaque es la
 > estación que se **ve** sufrir.*
 >
-> *Pero el bloqueo no es el problema: es el cuello del control propagándose hacia atrás.
-> Lucas va a mostrar qué pasa cuando uno ataca el síntoma."*
-
-## Lámina 16 — El límite, después de la mejora
-
-> *"Volvimos a correr el barrido completo de carga, ahora con la mejora aplicada.*
->
-> *El límite de servicio pasa de doscientos cuarenta y dos a **trescientos dos pedidos
-> diarios**: un veinticinco por ciento más de capacidad útil.*
->
-> *Esos sesenta pedidos diarios adicionales aportan ocho millones setecientos mil pesos de
-> margen al mes, contra novecientos cuarenta y dos mil de costo.*
->
-> *Y esto es lo importante: **este argumento no depende del supuesto débil**. En la lámina
-> anterior el retorno dependía de cuánto cuesta un atraso, que es un número que inventamos
-> nosotros. Acá el retorno viene del crecimiento que la mejora habilita, y eso se mide
-> directo."*
-
-> **Matías:** tu lámina 16 viene después de las tres de Lucas. Cuando él termine la 15, pasas
-> tú. Coordínenlo antes para que no haya un silencio.
-
----
-
-# LUCAS · Qué hacer y cuánto cuesta
+> *Pero el bloqueo no es el problema: es el cuello del control propagándose hacia atrás."*
 
 ## Lámina 13 — Cinco intervenciones
 
-> *"Probamos cinco cosas distintas, todas con las mismas semillas para que la comparación sea
-> limpia.*
+> *"Con ese diagnóstico probamos cinco cosas distintas, todas con las mismas semillas para que
+> la comparación sea limpia.*
 >
 > *Arriba, el cumplimiento. Abajo, el bloqueo del empaque. Las dos barras celestes son las que
 > llegan a la meta del noventa y cinco por ciento: agregar una persona en control, y el turno
 > escalonado.*
 >
-> *Pero fíjense en la última barra de abajo."*
+> *Pero fíjense en la última barra de abajo, la del tercer operario en empaque. Lucas les
+> cuenta por qué dos de estas cinco no sirvieron.*
+>
+> *Lucas."*
+
+---
+
+# LUCAS · Láminas 14 a 16 · Qué hacer y cuánto vale
 
 ## Lámina 14 — Lo que no funcionó
 
@@ -293,11 +285,27 @@ chileno de tamaño medio; está justificado en el modelo económico, lámina 9.
 > un pesos. Ese es el número sobre el que la empresa decide, y no depende de lo que nosotros
 > hayamos supuesto."*
 
+## Lámina 16 — El límite, después de la mejora
+
+> *"Y acá está el argumento más fuerte, que además no depende de ningún supuesto nuestro.*
+>
+> *Volvimos a correr el barrido completo de carga, ahora con la mejora aplicada. El límite de
+> servicio pasa de doscientos cuarenta y dos a **trescientos dos pedidos diarios**: un
+> veinticinco por ciento más de capacidad útil.*
+>
+> *Esos sesenta pedidos diarios adicionales aportan ocho millones setecientos mil pesos de
+> margen al mes, contra novecientos cuarenta y dos mil de costo.*
+>
+> *En la lámina anterior el retorno dependía de cuánto cuesta un atraso, que es un número que
+> inventamos nosotros. **Acá el retorno viene del crecimiento que la mejora habilita**, y eso
+> se mide directo. La inversión no solo reduce atrasos: abre espacio para vender más sin
+> contratar a nadie más."*
+
 ---
 
-# LÁMINA 17 — Cierre · los cinco en cámara o de pie
+# LÁMINA 17 — Cierre · los cinco de pie
 
-Repartir los cuatro puntos, uno cada uno, y el cierre lo da quien abrió.
+Un punto cada uno, en el mismo orden en que expusieron. Cierra quien abrió.
 
 **Catalina:** *"El cuello no era el que se veía. El bloqueo del empaque era el síntoma; la
 causa estaba una estación más adelante."*
@@ -308,14 +316,27 @@ ochenta pedidos diarios y solo cumple hasta doscientos cuarenta y dos."*
 **Bianca:** *"Conviene pagar capacidad por horas, no por jornadas. El turno escalonado logra
 lo mismo que una contratación completa a tres cuartos del costo incremental."*
 
-**Lucas:** *"Y cuando un supuesto es débil, se convierte en pregunta. En vez de defender
+**Matías:** *"Y cuando un supuesto es débil, se convierte en pregunta. En vez de defender
 cuánto cuesta un atraso, el modelo entrega el valor desde el cual decidir."*
 
-**Matías cierra:** *"Las fórmulas del ramo nos dijeron que el control superaba rho igual a uno
+**Lucas cierra:** *"Las fórmulas del ramo nos dijeron que el control superaba rho igual a uno
 en la cresta. La simulación nos dijo cuánto cuesta eso en pesos, y qué hacer al respecto.
 Muchas gracias."*
 
 ---
+
+## Las entregas entre uno y otro
+
+Cada bloque termina nombrando al que sigue. Es lo único que hay que coordinar y evita el
+silencio incómodo:
+
+```
+Catalina (lámina 4)  → "Gabriel."
+Gabriel  (lámina 7)  → "Bianca sigue con la demanda y los números."
+Bianca   (lámina 10) → "Matías."
+Matías   (lámina 13) → "Lucas."
+Lucas    (lámina 16) → pasa directo al cierre de los cinco
+```
 
 ## Antes de exponer
 
