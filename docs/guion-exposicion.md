@@ -13,8 +13,8 @@ cierre. Nadie interrumpe a nadie.
 |---|---|---|---|
 | Quien abra | 1 | 0:00 – 0:30 | Portada |
 | **Catalina Araniz** | **2 – 4** | 0:30 – 3:15 | El problema y el sistema |
-| **Gabriel Araya** | **5 – 7** | 3:15 – 6:00 | Por qué hay que simular |
-| **Bianca Torres** | **8 – 10** | 6:00 – 8:45 | La demanda, el dinero y los números |
+| **Bianca Torres** | **5 – 7** | 3:15 – 6:00 | Por qué hay que simular |
+| **Gabriel Araya** | **8 – 10** | 6:00 – 8:45 | La demanda, el dinero y los números |
 | **Matías Torres** | **11 – 13** | 8:45 – 11:30 | Los límites y el diagnóstico |
 | **Lucas Mora** | **14 – 16** | 11:30 – 14:15 | Qué hacer y cuánto vale |
 | Los cinco | 17 | 14:15 – 15:00 | Conclusiones |
@@ -49,7 +49,7 @@ cualquiera sobre cualquier lámina.
 > **cuándo**."*
 
 **Si preguntan de dónde salen los 300 pedidos:** es el volumen de un comercio electrónico
-chileno de tamaño medio; está justificado en el modelo económico, que ve Bianca.
+chileno de tamaño medio; está justificado en el modelo económico, que ve Gabriel.
 
 ## Lámina 3 — El sistema modelado
 
@@ -74,18 +74,18 @@ chileno de tamaño medio; está justificado en el modelo económico, que ve Bian
 > pedía el enunciado.*
 >
 > *Dos colas en serie: tenemos tres. Una estación con tres o más servidores: picking tiene
-> tres. El modelo no calculable con las fórmulas del ramo: eso lo explica Gabriel ahora. Los
+> tres. El modelo no calculable con las fórmulas del ramo: eso lo explica Bianca ahora. Los
 > indicadores de colas, las pruebas de carga y la re-simulación están todos, y vamos a pasar
 > por cada uno.*
 >
-> *Gabriel."*
+> *Bianca."*
 
 > **Catalina:** esta lámina es un índice, no un tema. No te detengas más de treinta segundos.
-> Cerrar nombrando a Gabriel hace limpia la entrega.
+> Cerrar nombrando a Bianca hace limpia la entrega.
 
 ---
 
-# GABRIEL · Láminas 5 a 7 · Por qué hay que simular
+# BIANCA · Láminas 5 a 7 · Por qué hay que simular
 
 ## Lámina 5 — Por qué no se puede resolver con fórmulas
 
@@ -122,8 +122,8 @@ chileno de tamaño medio; está justificado en el modelo económico, que ve Bian
 > *Lo que la fórmula **no** puede decir es cuánto crece en esas dos horas. Eso lo responde la
 > simulación."*
 
-> **Gabriel:** esta es la lámina técnicamente más densa. Ve despacio, columna por columna. Si
-> el profesor va a interrumpir, va a ser acá.
+> **Bianca:** esta es la lámina técnicamente más densa del trabajo. Ve despacio, columna por
+> columna. Si el profesor va a interrumpir, va a ser acá.
 
 ## Lámina 7 — De dónde sale cada distribución
 
@@ -143,13 +143,13 @@ chileno de tamaño medio; está justificado en el modelo económico, que ve Bian
 > subyacente, no la media observada. Pasarle 4,5 directamente habría dado tiempos de 97
 > minutos. Lo detectamos verificando, y está documentado.*
 >
-> *Bianca sigue con la demanda y los números."*
+> *Gabriel sigue con la demanda y los números."*
 
 > Ese párrafo del error **dilo**. Mostrar un error propio detectado y corregido suma.
 
 ---
 
-# BIANCA · Láminas 8 a 10 · La demanda, el dinero y los números
+# GABRIEL · Láminas 8 a 10 · La demanda, el dinero y los números
 
 ## Lámina 8 — La demanda tiene forma
 
@@ -195,7 +195,7 @@ chileno de tamaño medio; está justificado en el modelo económico, que ve Bian
 >
 > *Matías."*
 
-> **Bianca:** el párrafo del rango es importante. Reportar la dispersión y no solo el
+> **Gabriel:** el párrafo del rango es importante. Reportar la dispersión y no solo el
 > promedio es exactamente lo que el ramo enseña.
 
 ---
@@ -310,10 +310,10 @@ Un punto cada uno, en el mismo orden en que expusieron. Cierra quien abrió.
 **Catalina:** *"El cuello no era el que se veía. El bloqueo del empaque era el síntoma; la
 causa estaba una estación más adelante."*
 
-**Gabriel:** *"Capacidad y cumplimiento son cosas distintas. La bodega procesa cuatrocientos
+**Bianca:** *"Capacidad y cumplimiento son cosas distintas. La bodega procesa cuatrocientos
 ochenta pedidos diarios y solo cumple hasta doscientos cuarenta y dos."*
 
-**Bianca:** *"Conviene pagar capacidad por horas, no por jornadas. El turno escalonado logra
+**Gabriel:** *"Conviene pagar capacidad por horas, no por jornadas. El turno escalonado logra
 lo mismo que una contratación completa a tres cuartos del costo incremental."*
 
 **Matías:** *"Y cuando un supuesto es débil, se convierte en pregunta. En vez de defender
@@ -331,9 +331,9 @@ Cada bloque termina nombrando al que sigue. Es lo único que hay que coordinar y
 silencio incómodo:
 
 ```
-Catalina (lámina 4)  → "Gabriel."
-Gabriel  (lámina 7)  → "Bianca sigue con la demanda y los números."
-Bianca   (lámina 10) → "Matías."
+Catalina (lámina 4)  → "Bianca."
+Bianca   (lámina 7)  → "Gabriel sigue con la demanda y los números."
+Gabriel  (lámina 10) → "Matías."
 Matías   (lámina 13) → "Lucas."
 Lucas    (lámina 16) → pasa directo al cierre de los cinco
 ```

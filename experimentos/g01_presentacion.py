@@ -242,7 +242,7 @@ def construir():
   </table>"""))
 
     # 5 ── Por qué no es calculable
-    L.append(lamina(next(num_lamina), T, "Decisión de diseño · la central", "Gabriel Araya", """
+    L.append(lamina(next(num_lamina), T, "Decisión de diseño · la central", "Bianca Torres", """
   <h2>Por qué no se puede resolver<br>con las fórmulas del ramo</h2>
   <ul>
     <li><strong>Ningún servicio es exponencial.</strong> Una lognormal y dos Erlang. Las
@@ -265,7 +265,7 @@ def construir():
         f"<td>{num(f['capacidad_hora'])}</td><td>{num(f['rho'], 2)}</td>"
         f"<td>{num(f['rho_pico'], 2)}</td></tr>"
         for f in p.tabla_parametros())
-    L.append(lamina(next(num_lamina), T, "Parámetros de entrada", "Gabriel Araya", f"""
+    L.append(lamina(next(num_lamina), T, "Parámetros de entrada", "Bianca Torres", f"""
   <h2>Los parámetros, en la notación del ramo</h2>
   <table>
     <tr><th>Estación</th><th><span class="tal-cual">λ</span> (ped/h)</th>
@@ -284,7 +284,7 @@ def construir():
      lo responde la simulación, no la fórmula.</p>"""))
 
     # 6 ── Justificación de los servicios
-    L.append(lamina(next(num_lamina), T, "Justificación de los supuestos", "Gabriel Araya", f"""
+    L.append(lamina(next(num_lamina), T, "Justificación de los supuestos", "Bianca Torres", f"""
   <h2>De dónde sale cada distribución</h2>
   <ul>
     <li><strong>Picking — lognormal, {num(p.PICKING.media_min)} min.</strong> Lo domina el
@@ -302,7 +302,7 @@ def construir():
      habría dado tiempos de 97 minutos en vez de {num(p.PICKING.media_min)}.</p>"""))
 
     # 7 ── Perfil de llegadas
-    L.append(lamina(next(num_lamina), T, "Justificación de los supuestos", "Bianca Torres", f"""
+    L.append(lamina(next(num_lamina), T, "Justificación de los supuestos", "Gabriel Araya", f"""
   <h2>La demanda tiene forma</h2>
   <div class="figura"><img src="graficos/g1-perfil-llegadas.png" alt="Perfil horario"></div>
   <p class="grande">Media de {num(p.LAMBDA_PROMEDIO_HORA, 0)} pedidos/hora, cresta de
@@ -310,7 +310,7 @@ def construir():
      <strong>en la cresta</strong>, no en el promedio.</p>"""))
 
     # 8 ── Economía
-    L.append(lamina(next(num_lamina), T, "Justificación de los cálculos", "Bianca Torres", f"""
+    L.append(lamina(next(num_lamina), T, "Justificación de los cálculos", "Gabriel Araya", f"""
   <h2>El negocio tiene que cerrar</h2>
   <table>
     <tr><th>Concepto</th><th>Al mes</th></tr>
@@ -331,7 +331,7 @@ def construir():
   </div>"""))
 
     # 9 ── Resultados base
-    L.append(lamina(next(num_lamina), T, "Resultados · modelo base", "Bianca Torres", f"""
+    L.append(lamina(next(num_lamina), T, "Resultados · modelo base", "Gabriel Araya", f"""
   <h2>Los indicadores del día típico</h2>
   <table>
     <tr><th>Estación</th><th><span class="tal-cual">W<sub>q</sub></span></th><th>W</th><th><span class="tal-cual">L<sub>q</sub></span></th>

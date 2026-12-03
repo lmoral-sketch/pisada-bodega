@@ -170,3 +170,16 @@ no aprobadas**.
   del repositorio porque requiere Chrome y puppeteer. El Markdown sigue siendo la fuente; si
   cambia el guion, el PDF hay que rehacerlo.
 - **Propuestas no aprobadas:** ninguna.
+
+## 2026-12-02 | agente: Claude Code (claude-opus-5)
+
+- **Prompt:** «intercambia el rol de gabriel con bianca, que bianca diga lo mas denso».
+- **Cambios:** intercambiados los bloques 5–7 y 8–10. **Bianca** toma el bloque denso —por qué
+  el modelo no es calculable, los parámetros en notación del ramo y las distribuciones— y
+  **Gabriel** toma la demanda, la economía y los indicadores. Los bloques siguen siendo
+  consecutivos y de tres láminas.
+  Actualizados también los nombres dentro del guion: las frases de entrega entre uno y otro,
+  las notas al expositor, las referencias cruzadas entre láminas y el reparto del cierre.
+  Regenerados los dos PDF.
+- **Defectos conocidos:** ninguno nuevo.
+- **Propuestas no aprobadas:** ninguna.
