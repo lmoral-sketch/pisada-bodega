@@ -132,6 +132,17 @@ pip install -r requirements.txt
 ```
 
 ```bash
+python ejecutar_todo.py
+```
+
+Eso corre los cuatro experimentos, regenera los gráficos y reconstruye la presentación.
+Demora unos 15 minutos. Las semillas son fijas, así que los resultados son idénticos en
+cualquier máquina: verificado clonando el repositorio en limpio y comparando
+(`SLA = 92,8802 %` en ambos casos).
+
+O cada experimento por separado:
+
+```bash
 python experimentos/e01_base.py
 ```
 
@@ -162,6 +173,7 @@ bodega/
 ├── docs/
 │   ├── presentacion.html   17 láminas, generadas desde los resultados
 │   ├── defensa.md          Preguntas probables del profesor y cómo responderlas
+│   ├── rubrica.md          Cada criterio de evaluación contra su evidencia
 │   └── graficos/           Los cinco gráficos
 └── logs/prompts.md     Registro de prompts exigido por el enunciado
 ```

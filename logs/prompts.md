@@ -102,3 +102,26 @@ no aprobadas**.
   - E-04 habilita el argumento económico más fuerte del trabajo y **llegó al final**: si se hubiera corrido antes, E-03 se habría planteado de otra forma. Queda como está porque el recorrido —primero el supuesto débil, después el argumento que no depende de él— es honesto y vale como relato.
   - La rúbrica sigue sin estar disponible.
 - **Propuestas no aprobadas:** ninguna.
+
+## 2026-12-02 | agente: Claude Code (claude-opus-5)
+
+- **Prompt:** la rúbrica de evaluación del Trabajo 2 en PDF.
+- **Cambios:** auditoría del trabajo contra los cinco criterios de la rúbrica, que pondera
+  Modelado 20 %, Parámetros y CIW 20 %, Mejoras y re-simulación 20 %, Entregables 10 % y
+  **Presentación y defensa 30 %**.
+  - `docs/rubrica.md`: cada criterio mapeado a su evidencia concreta, más una sección de
+    flancos declarados.
+  - **Reparto equilibrado de láminas.** La rúbrica puntúa que todos expongan «de forma
+    equilibrada» y castiga la «participación desigual». Gabriel tenía cuatro láminas y Bianca
+    dos; la lámina del perfil de demanda pasó a Bianca y ahora son **tres por integrante**.
+  - **Reproducibilidad verificada, no supuesta.** El nivel «Excelente» del criterio 4 pide un
+    repositorio «100 % reproducible». Se agregó `ejecutar_todo.py` y se comprobó clonando el
+    repositorio en un directorio limpio, creando el entorno desde `requirements.txt` y
+    ejecutando: `SLA = 92,8802 %`, idéntico al del repositorio original.
+- **Defectos conocidos:**
+  - La rúbrica llegó cuando el trabajo ya estaba hecho. Coincidió bien con lo construido, pero
+    dos ajustes —el reparto y la verificación de reproducibilidad— salieron de leerla, no del
+    enunciado. Haberla pedido antes habría sido mejor.
+  - Los tres flancos conocidos siguen en pie y están declarados: tiempos de servicio
+    estimados, costo del atraso supuesto, y ausencia de reproceso y ausentismo en el modelo.
+- **Propuestas no aprobadas:** ninguna.

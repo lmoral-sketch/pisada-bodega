@@ -302,7 +302,7 @@ def construir():
      habría dado tiempos de 97 minutos en vez de {num(p.PICKING.media_min)}.</p>"""))
 
     # 7 ── Perfil de llegadas
-    L.append(lamina(next(num_lamina), T, "Justificación de los supuestos", "Gabriel Araya", f"""
+    L.append(lamina(next(num_lamina), T, "Justificación de los supuestos", "Bianca Torres", f"""
   <h2>La demanda tiene forma</h2>
   <div class="figura"><img src="graficos/g1-perfil-llegadas.png" alt="Perfil horario"></div>
   <p class="grande">Media de {num(p.LAMBDA_PROMEDIO_HORA, 0)} pedidos/hora, cresta de
