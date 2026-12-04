@@ -162,7 +162,7 @@ def construir():
     equilibrio = d_costo / evitados
 
     L = []
-    T = 17
+    T = 18
     import itertools
     num_lamina = itertools.count(2)
 
@@ -436,6 +436,25 @@ def construir():
   <p class="cita" style="margin-top:3vh">Las fórmulas del ramo dijeron que el control
      superaba ρ = 1 en la cresta. La simulación dijo cuánto cuesta eso en pesos, y qué
      hacer al respecto.</p>"""))
+
+    # ── Anexo: queda en pantalla durante las preguntas ─────────────────────
+    L.append(lamina(next(num_lamina), T, "Anexo", "Queda en pantalla para las preguntas", f"""
+  <h2>Dónde está todo</h2>
+  <p class="grande" style="font-size:2.1vw;color:var(--azul-utem);font-weight:600;
+     margin-bottom:3vh">github.com/lmoral-sketch/pisada-bodega</p>
+  <ul style="font-size:1.4vw">
+    <li><strong>modelo/</strong> — parámetros con su justificación, la red en Ciw,
+        la simulación y la economía</li>
+    <li><strong>experimentos/</strong> — los cuatro experimentos: base, carga, mejoras
+        y el límite después de la mejora</li>
+    <li><strong>resultados/</strong> — las salidas en JSON de cada corrida</li>
+    <li><strong>logs/prompts.md</strong> — el registro de prompts</li>
+  </ul>
+  <p class="grande" style="margin-top:3vh">Para reproducirlo:
+     <code style="font-size:1.3vw">pip install -r requirements.txt</code> y
+     <code style="font-size:1.3vw">python ejecutar_todo.py</code>.
+     Las semillas son fijas: los números salen idénticos en cualquier máquina.</p>
+  <p class="grande">Repositorio <strong>público</strong>, sin necesidad de cuenta ni permisos.</p>"""))
 
     html = f"""<!doctype html>
 <html lang="es">

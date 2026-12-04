@@ -1,5 +1,12 @@
 # Registro de prompts
 
+**Repositorio del trabajo:** https://github.com/lmoral-sketch/pisada-bodega
+
+Ahí están el código de la simulación, los cuatro experimentos, los resultados en JSON y la
+presentación. El repositorio es público: no hace falta cuenta ni permisos para abrirlo.
+
+---
+
 Exigido por el enunciado del Trabajo 2: *«El detalle de prompts usados para resolver el
 trabajo»*. El formato sigue el del repositorio de ejemplo del profesor
 (`github.com/jabtools/tiempo`), con dos campos propios: **defectos conocidos** y **propuestas
@@ -182,4 +189,18 @@ no aprobadas**.
   las notas al expositor, las referencias cruzadas entre láminas y el reparto del cierre.
   Regenerados los dos PDF.
 - **Defectos conocidos:** ninguno nuevo.
+- **Propuestas no aprobadas:** ninguna.
+
+## 2026-12-04 | agente: Claude Code (claude-opus-5)
+
+- **Prompt:** «puedes agregarle una anexo al pdf donde este el link por si acaso del repo».
+- **Cambios:**
+  - **Lámina 18, «Anexo — dónde está todo»**: el enlace al repositorio, qué hay en cada
+    carpeta y los dos comandos para reproducir los resultados. No la expone nadie: queda en
+    pantalla durante las preguntas, de modo que si el profesor pide ver el código ya está
+    proyectado dónde buscarlo.
+  - El enlace al repositorio también encabeza ahora `logs/prompts.md`, y por lo tanto su PDF.
+  - Regenerados los tres PDF y actualizado el guion con una nota sobre la lámina 18.
+- **Defectos conocidos:** ninguno nuevo. Verificado que la cadena `pisada-bodega` aparece en
+  el texto extraíble de los dos PDF que se entregan.
 - **Propuestas no aprobadas:** ninguna.

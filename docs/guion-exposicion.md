@@ -18,6 +18,7 @@ cierre. Nadie interrumpe a nadie.
 | **Matías Torres** | **11 – 13** | 8:45 – 11:30 | Los límites y el diagnóstico |
 | **Lucas Mora** | **14 – 16** | 11:30 – 14:15 | Qué hacer y cuánto vale |
 | Los cinco | 17 | 14:15 – 15:00 | Conclusiones |
+| — | 18 | durante las preguntas | Anexo: dónde está el repositorio |
 
 **Lo que viene después es lo que más pesa:** las preguntas. Cada uno debería leer
 [`defensa.md`](defensa.md) completo, no solo su parte, porque el profesor puede preguntarle a
@@ -337,6 +338,12 @@ Gabriel  (lámina 10) → "Matías."
 Matías   (lámina 13) → "Lucas."
 Lucas    (lámina 16) → pasa directo al cierre de los cinco
 ```
+
+## La lámina 18
+
+Es un **anexo**: nadie la expone. Al terminar el cierre, avanzar una lámina más y dejarla en
+pantalla durante las preguntas. Muestra el enlace al repositorio y cómo reproducir los
+resultados, de modo que si el profesor pide ver el código, ya está proyectado dónde buscarlo.
 
 ## Antes de exponer
 
